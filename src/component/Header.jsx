@@ -210,7 +210,7 @@ const Header = () => {
             <div className="contactRight">
               <h3>Email: </h3>
               <p>
-                Altsupport1 <br /> @yahoo.com
+                altsuport1 <br /> @gmail.com
               </p>
             </div>
           </div>
@@ -223,7 +223,10 @@ const Header = () => {
             </div>
             <div className="contactRightTab">
               <h3>Email: </h3>
-              <p> Altsupport1@yahoo.com</p>
+              <p> altsuport1@gmail.com</p>
+              <br />
+              <h3>Fax: </h3>
+              <p>+1 443-545-7323</p>
             </div>
           </div>
         </div>

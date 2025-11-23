@@ -131,7 +131,7 @@ const Footer = () => {
                     className="webMail text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsupport1@gmail.com
+                    altsuport1@gmail.com
                     <br />
                   </span>
                   {/* Mobile footer mail */}
@@ -139,7 +139,7 @@ const Footer = () => {
                     className="mobileMail text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsupport1
+                    altsuport1
                     <br /> @gmail.com
                     <br />
                   </span>
@@ -194,14 +194,14 @@ const Footer = () => {
                     className="webMail text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsupport1@gmail.com
+                    altsuport1@gmail.com
                   </span>
                   {/* Mobile footer mail */}
                   <p
                     className="mobileMail textM1 text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsupport1 <br /> @gmail.com
+                    altsuport1 <br /> @gmail.com
                   </p>
                 </div>
               </div>

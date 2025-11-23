@@ -149,7 +149,7 @@ const ContactPage = () => {
                 className="font-semibold text-base tracking-wide pb-2"
                 style={{ color: "#00051B" }}
               >
-                altsupport1@gmail.com
+                altsuport1@gmail.com
               </p>
             </div>
           </div>
