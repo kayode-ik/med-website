@@ -5,7 +5,7 @@ import "../styles/footerStyles.css";
 
 const Footer = () => {
   return (
-    <div className="footerContainer">
+    <footer className="footerContainer">
       <div className="footerWrapper ml-10 mr-10 ">
         <div className="footerContent  flex gap-8 pt-20 pb-10 justify-around">
           {/* logo */}
@@ -92,14 +92,14 @@ const Footer = () => {
                   <span className="font-semibold text-sm">Head Office: </span>{" "}
                   <br />
                   <span className="text-sm webCont">
-                    100 Owings ct suite 11
+                    100 Owings Ct, Suite 11
                     <br />
-                    Reistertown  MD 21136
+                    Reisterstown, MD 21136
                   </span>
                   <span className="text-sm mobileCont">
-                    100 Owings ct suite 11
+                    100 Owings Ct, Suite 11
                     <br />
-                    Reistertown  MD 21136
+                    Reisterstown, MD 21136
                   </span>
                 </div>
               </div>
@@ -119,13 +119,21 @@ const Footer = () => {
                 <div className="contact1">
                   <span className="text-sm font-semibold ">Phone: </span> <br />
                   <div className="numbersFooter">
-                    <span className="text-sm">+1 443-545-1660</span>
+                    <span className="text-sm">
+                      <a href="tel:+14435451660">+1 443-545-1660</a>
+                    </span>
                     <br />
-                    <span className="text-sm">+1 443-545-1650</span>
+                    <span className="text-sm">
+                      <a href="tel:+14435451650">+1 443-545-1650</a>
+                    </span>
                     <br />
-                    <span className="text-sm">+1 443-220-9506</span>
+                    <span className="text-sm">
+                      <a href="tel:+14432209506">+1 443-220-9506</a>
+                    </span>
                     <br />
-                    <span className="text-sm">+1 443-220-3040</span>
+                    <span className="text-sm">
+                      <a href="tel:+14432203040">+1 443-220-3040</a>
+                    </span>
                     <br />
                   </div>
                   <span className="text-sm font-semibold ">Fax: </span> <br />
@@ -140,7 +148,9 @@ const Footer = () => {
                     className="webMail text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsuport1@gmail.com
+                    <a href="mailto:altsuport1@gmail.com">
+                      altsuport1@gmail.com
+                    </a>
                     <br />
                   </span>
                   {/* Mobile footer mail */}
@@ -148,8 +158,10 @@ const Footer = () => {
                     className="mobileMail text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsuport1
-                    <br /> @gmail.com
+                    <a href="mailto:altsuport1@gmail.com">
+                      altsuport1
+                      <br /> @gmail.com
+                    </a>
                     <br />
                   </span>
                 </div>
@@ -172,9 +184,9 @@ const Footer = () => {
                   <span className="font-semibold text-sm">Head Office: </span>{" "}
                   <br />
                   <span className="text-sm mobileCont">
-                    100 Owings ct suite 11
+                    100 Owings Ct, Suite 11
                     <br />
-                    Reistertown  MD 21136
+                    Reisterstown, MD 21136
                   </span>
                 </div>
               </div>
@@ -193,10 +205,18 @@ const Footer = () => {
                 <div className="contact1">
                   <span className="text-sm font-semibold ">Phone: </span> <br />
                   <div className="numbersFooter">
-                    <span className="text-sm">+1 443-545-1660</span>
-                    <span className="text-sm">+1 443-545-1650</span>
-                    <span className="text-sm">+1 443-220-9506</span>
-                    <span className="text-sm">+1 443-220-3040</span>
+                    <span className="text-sm">
+                      <a href="tel:+14435451660">+1 443-545-1660</a>
+                    </span>
+                    <span className="text-sm">
+                      <a href="tel:+14435451650">+1 443-545-1650</a>
+                    </span>
+                    <span className="text-sm">
+                      <a href="tel:+14432209506">+1 443-220-9506</a>
+                    </span>
+                    <span className="text-sm">
+                      <a href="tel:+14432203040">+1 443-220-3040</a>
+                    </span>
                   </div>
                 </div>
                 <div className="contact2 pt-5 tracking-wide">
@@ -205,14 +225,18 @@ const Footer = () => {
                     className="webMail text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsuport1@gmail.com
+                    <a href="mailto:altsuport1@gmail.com">
+                      altsuport1@gmail.com
+                    </a>
                   </span>
                   {/* Mobile footer mail */}
                   <p
                     className="mobileMail textM1 text-sm font-semibold  "
                     style={{ color: "#fff" }}
                   >
-                    altsuport1 <br /> @gmail.com
+                    <a href="mailto:altsuport1@gmail.com">
+                      altsuport1 <br /> @gmail.com
+                    </a>
                   </p>
                 </div>
               </div>
@@ -228,7 +252,7 @@ const Footer = () => {
           Alternative dda home care 2025. All Rights Reserved
         </span>
       </div>
-    </div>
+    </footer>
   );
 };
 

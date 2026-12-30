@@ -24,9 +24,9 @@ const BtnComp = ({
 
   const buttonContent = (
     <>
-      {iconLeft && <img src={iconLeft} alt="image" className="mr-2" />}
+      {iconLeft && <img src={iconLeft} alt="" className="mr-2" />}
       {text}
-      {iconRight && <img src={iconRight} alt="image" className="ml-2" />}
+      {iconRight && <img src={iconRight} alt="" className="ml-2" />}
     </>
   );
 

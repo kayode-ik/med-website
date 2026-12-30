@@ -54,12 +54,14 @@
     /* Adjust font size for bold paragraph */
   }
 
-  .HeroLeftBox h1 {
+  .HeroLeftBox h1,
+  .HeroLeftBox h2 {
     width: 290px !important;
     font-size: 0.78rem !important;
   }
 
-  h1.text-base {
+  h1.text-base,
+  .HeroLeftBox h2.text-base {
     margin-top: 2rem;
   }
 
