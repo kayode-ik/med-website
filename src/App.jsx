@@ -6,6 +6,7 @@ import ServicesPage from "./pages/Services";
 // import ProjectPage from "./pages/Projects";
 import ContactPage from "./pages/Contacts";
 import Header from "./component/Header";
+import RouteSeo from "./component/RouteSeo";
 import HomePage from "./pages/Home";
 // import AmenitiesPage from "./pages/Amenities";
 // import NotFoundPage from "./pages/NotFound";
@@ -15,6 +16,8 @@ import HomePage from "./pages/Home";
 function App() {
   return (
     <BrowserRouter>
+      {/* Page title, description and canonical for the current route */}
+      <RouteSeo />
       {/* Header */}
       <Header />
       <Routes>
