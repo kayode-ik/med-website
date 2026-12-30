@@ -42,6 +42,7 @@ const ContactPage = () => {
   };
   return (
     <div className="contactContainer" style={{ minHeight: '100vh', paddingTop: '70px' }}>
+      <main className="contents">
       <div
         className="contactSection bg-cover bg-center "
         style={{ backgroundImage: `url(${contactBg})` }}
@@ -55,9 +56,9 @@ const ContactPage = () => {
             >
               Want to talk?
             </span>
-            <h3 className="text-4xl text-black uppercase font-extrabold tracking-wide">
+            <h1 className="text-4xl text-black uppercase font-extrabold tracking-wide">
               Contact us
-            </h3>
+            </h1>
           </div>
 
           <form onSubmit={handleSubmit} className="formCon pt-8 px-48">
@@ -71,6 +72,9 @@ const ContactPage = () => {
               <br />
               <input
                 type="text"
+                id="name"
+                name="name"
+                autoComplete="name"
                 value={formData.name}
                 onChange={(e) => setFormData({...formData, name: e.target.value})}
                 className="outline-none border-none w-full p-2 my-4"
@@ -87,6 +91,9 @@ const ContactPage = () => {
               <br />
               <input
                 type="email"
+                id="email"
+                name="email"
+                autoComplete="email"
                 value={formData.email}
                 onChange={(e) => setFormData({...formData, email: e.target.value})}
                 className="outline-none border-none w-full p-2 my-4"
@@ -138,15 +145,16 @@ const ContactPage = () => {
         <div className="locationContent1 mx-24 mt-24">
           <div className="locTop flex flex-col items-center">
             <img src={location} alt="" className="w-8" />
-            <h3
+            <h2
               className="font-semibold text-base tracking-wide pt-8"
               style={{ color: "#00051B" }}
             >
               Head Office:
-            </h3>
+            </h2>
             <span className="font-Gilroy-regular -w-52 text-center text-sm font- tracking-wide">
-              100 Owings ct suite 11
-              Reistertown  MD 21136
+              100 Owings Ct, Suite 11
+              <br />
+              Reisterstown, MD 21136
             </span>
           </div>
         </div>
@@ -160,25 +168,25 @@ const ContactPage = () => {
               className="font-semibold text-base tracking-wide pb-2"
               style={{ color: "#00051B" }}
             >
-              +1 443-545-1660
+              <a href="tel:+14435451660">+1 443-545-1660</a>
             </p>
             <p
               className="font-semibold text-base tracking-wide pb-2"
               style={{ color: "#00051B" }}
             >
-              +1 443-545-1650
+              <a href="tel:+14435451650">+1 443-545-1650</a>
             </p>
             <p
               className="font-semibold text-base tracking-wide pb-2"
               style={{ color: "#00051B" }}
             >
-              +1 443-220-9506
+              <a href="tel:+14432209506">+1 443-220-9506</a>
             </p>
             <p
               className="font-semibold text-base tracking-wide pb-2"
               style={{ color: "#00051B" }}
             >
-              +1 443-220-3040
+              <a href="tel:+14432203040">+1 443-220-3040</a>
             </p>
              <p
               className="font-semibold text-base tracking-wide pb-2"
@@ -205,7 +213,7 @@ const ContactPage = () => {
                 className="font-semibold text-base tracking-wide pb-2"
                 style={{ color: "#00051B" }}
               >
-                altsuport1@gmail.com
+                <a href="mailto:altsuport1@gmail.com">altsuport1@gmail.com</a>
               </p>
             </div>
           </div>
@@ -214,6 +222,7 @@ const ContactPage = () => {
 
     {/* Special Program */}
     {/* <SpecialPrograms /> */}
+      </main>
 
       {/* footer */}
       <Footer />

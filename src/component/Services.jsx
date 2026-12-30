@@ -27,7 +27,7 @@ const ServicesCmp = ({ services }) => {
         >
           <div className={`ourServiceIcon ${service.iconClass}`}>
             <div className="ourServiceIconLabel">
-              <img src={service.icon} alt={`Service ${index + 1}`} />
+              <img src={service.icon} alt="" />
             </div>
           </div>
           <div className="ourServiceContent">

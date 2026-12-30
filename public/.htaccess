@@ -1,0 +1,35 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # SEO: one host. Send www to the bare domain with a permanent redirect.
+  RewriteCond %{HTTP_HOST} ^www\.alternativesupportcare\.com$ [NC]
+  RewriteRule ^(.*)$ https://alternativesupportcare.com/$1 [R=301,L]
+
+  # SEO: one URL per page. /about/ goes to /about.
+  RewriteRule ^(about|services|contact)/$ /$1 [R=301,L]
+
+  # SEO: the four app routes get their own title, description and canonical
+  # from seo-shell.php. If that file is missing, they get the plain index.html.
+  # Adding a route in src/App.jsx? Add it on the two (about|services|contact) lines below,
+  # in $pages in seo-shell.php, in src/component/RouteSeo.jsx and in sitemap.xml.
+  RewriteCond %{DOCUMENT_ROOT}/seo-shell.php -f
+  RewriteRule ^$ seo-shell.php?r=home [L]
+  RewriteCond %{DOCUMENT_ROOT}/seo-shell.php -f
+  RewriteRule ^(about|services|contact)$ seo-shell.php?r=$1 [L]
+  RewriteRule ^(about|services|contact)$ index.html [L]
+</IfModule>
+
+# SEO: any other URL that is not a real file is a real 404.
+# It used to return the home page with status 200.
+ErrorDocument 404 /404.html
+
+# SEO and safety: standard security headers.
+# HSTS tells browsers to use https only. It has no includeSubDomains and no preload.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+</IfModule>

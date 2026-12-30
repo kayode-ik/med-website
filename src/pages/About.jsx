@@ -13,6 +13,7 @@ const AboutPage = () => {
   return (
     <>
       <div className="aboutContainer" style={{ minHeight: '100vh', paddingTop: '70px' }}>
+        <main className="contents">
         {/* Hero Section */}
         {/* Hero Section with text */}
         <div
@@ -21,9 +22,9 @@ const AboutPage = () => {
         >
           {/* <div className="absolute inset-0 bg-black opacity-50  z-0"></div> */}
           <div className="aboutText">
-            <h2 className="text-center pt-28 text-white font-Bold uppercase text-4xl tracking-wide">
+            <h1 className="text-center pt-28 text-white font-Bold uppercase text-4xl tracking-wide">
               About Us
-            </h2>
+            </h1>
           </div>
         </div>
 
@@ -40,7 +41,9 @@ const AboutPage = () => {
                   {/* mission image */}
                   <img
                     src={missionImg}
-                    alt="mission image"
+                    alt="A father and his young daughter, who uses a wheelchair, smiling and touching noses"
+                    width={612}
+                    height={408}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -63,7 +66,9 @@ const AboutPage = () => {
                   {/* mission image */}
                   <img
                     src={missionImg3}
-                    alt="mission image"
+                    alt="A group of people, some using wheelchairs, cheering together at a fun run"
+                    width={612}
+                    height={408}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -83,13 +88,17 @@ const AboutPage = () => {
               {/* mission image */}
               <img
                 src={missionImg}
-                alt="mission image"
+                alt="A father and his young daughter, who uses a wheelchair, smiling and touching noses"
+                width={612}
+                height={408}
                 className="w-full h-full object-cover"
               />
             </div>
           </div>
         </div>
 
+
+        </main>
 
         {/* footer */}
         <Footer />

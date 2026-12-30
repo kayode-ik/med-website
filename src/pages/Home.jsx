@@ -150,14 +150,14 @@ const HomePage = () => {
       iconClass: "serv2",
       title: "Shared Living",
       description:
-        " Shared Living focuses on the long-term relationships that develop from cohabiting, creating nurturing households, and fostering close personal connections between a participant and he host family. In Shared Living, a family o ndividual offers their stable and loving home environment to a person with a disability, providing necessary care while receiving compensation for their efforts. Typical providers include single parents, retirees, and widows or widowers essentially anyone who has the capacity in their heart and home to share the variety of experiences that life presents.",
+        " Shared Living focuses on the long-term relationships that develop from cohabiting, creating nurturing households, and fostering close personal connections between a participant and the host family. In Shared Living, a family or individual offers their stable and loving home environment to a person with a disability, providing necessary care while receiving compensation for their efforts. Typical providers include single parents, retirees, and widows or widowers essentially anyone who has the capacity in their heart and home to share the variety of experiences that life presents.",
     },
     {
       icon: servImg5,
       iconClass: "serv3",
       title: "Nursing Services",
       description:
-        " Alternative DDA Care offers personalized Nursing Support Services provided by licensed registered nurses in Maryland. Services include nursing consultation, health case manage-ment, and delegation, all based on individual evaluations. Preauthorization from the Developmental Disabilities Administration is required and documented in the participant’s Person-Centered Plan. In addition to direct care, the program includesstaff oversight, training, and education to ensure comprehensive, high-quality support that promotes each participant’s health and well-being.",
+        " Alternative DDA Care offers personalized Nursing Support Services provided by licensed registered nurses in Maryland. Services include nursing consultation, health case management, and delegation, all based on individual evaluations. Preauthorization from the Developmental Disabilities Administration is required and documented in the participant’s Person-Centered Plan. In addition to direct care, the program includes staff oversight, training, and education to ensure comprehensive, high-quality support that promotes each participant’s health and well-being.",
     },
     {
       icon: servImg4,
@@ -171,7 +171,7 @@ const HomePage = () => {
       iconClass: "serv5",
       title: "Transportation Services",
       description:
-        "Alternative DDA Care offer non-medical support, educa-tion, and transport for the participant and their family caregiver, enabling the participant to engage in community activities as outlined in their personalized care plan.",
+        "Alternative DDA Care offers non-medical support, education, and transport for the participant and their family caregiver, enabling the participant to engage in community activities as outlined in their personalized care plan.",
     },
     {
       icon: servImg3,
@@ -185,12 +185,12 @@ const HomePage = () => {
       iconClass: "serv7",
       title: "Personal Support",
       description:
-        "A special one-on-one program called Personal Supports gives our participant the chance to become more independent and engage with their community. In order to better fulfill our collaborative mission of ensuring that participants are completely assimilated and included in their neighborhoods, places of employment, and places of worship, we offer a comprehensive range of community-based su-pport, including improved development of the participant’s natural support system.",
+        "A special one-on-one program called Personal Supports gives our participant the chance to become more independent and engage with their community. In order to better fulfill our collaborative mission of ensuring that participants are completely assimilated and included in their neighborhoods, places of employment, and places of worship, we offer a comprehensive range of community-based support, including improved development of the participant’s natural support system.",
     },
     {
       icon: servImg8,
       iconClass: "serv6",
-      title: "Support Living",
+      title: "Supported Living",
       description:
         " The Supported Living program enables participants to navigate both the triumphs and setbacks of living independently while offering support and helping them make informed choices in all areas of their lives. This program upholds the belief that every participant has the right to steer their own future and experience the full range of successes and challenges that come with pursuing true independence. We commit our time and, importantly, our expertise to finding knowledgeable men and women who can deliver the highest quality of support to our participants.",
     },
@@ -201,6 +201,7 @@ const HomePage = () => {
     <>
       {/*  Start Homepage Wrapper */}
       <div className="homepageContainer">
+        <main className="contents">
         {/*  Hero Section */}
         <motion.div
           className="heroSection"
@@ -311,7 +312,7 @@ const HomePage = () => {
                       </p>
                     </div>
                     <div className="bottomHero">
-                      <h1
+                      <h2
                         className="text-base mb-8 mt-4 font-medium tracking-wider"
                         style={{ color: "#F6F6F6" }}
                       >
@@ -320,7 +321,7 @@ const HomePage = () => {
                         <br />
                         to help you live life to the fullest, every step of the
                         way.
-                      </h1>
+                      </h2>
                       {/* //{" "} */}
                       <Button
                         text="Our Services"
@@ -363,7 +364,12 @@ const HomePage = () => {
             </h2>
             <div className="ddaAboutLeft">
               {/* <div className="imgBorder"> */}
-              <img src={aboutdda} alt="" />
+              <img
+                src={aboutdda}
+                alt="People meeting in a bright lounge, one of them using a wheelchair"
+                width={612}
+                height={408}
+              />
               {/* </div> */}
             </div>
             <div className="ddaAboutRight webAboutUs">
@@ -448,7 +454,12 @@ const HomePage = () => {
               </h2>
               <div className="ederlyCareRight">
                 <div className="bestElderlyCareImageMobile">
-                  <img src={nurse_care} alt="elderlyCare1" />
+                  <img
+                    src={nurse_care}
+                    alt="A person with a white cane holding another person's hand"
+                    width={2000}
+                    height={1333}
+                  />
                 </div>
               </div>
               <div className="bestElderlyCareItem ">
@@ -476,7 +487,12 @@ const HomePage = () => {
             </div>
             <div className="ederlyCareRight">
               <div className="bestElderlyCareImageWeb">
-                <img src={nurse_care} alt="elderlyCare1" />
+                <img
+                    src={nurse_care}
+                    alt="A person with a white cane holding another person's hand"
+                    width={2000}
+                    height={1333}
+                  />
               </div>
             </div>
           </div>
@@ -523,6 +539,7 @@ const HomePage = () => {
           </div>
         </motion.div>
         {/* End Newsletter / contact Us Section */}
+        </main>
 
         {/* // Footer Section */}
         <Footer />

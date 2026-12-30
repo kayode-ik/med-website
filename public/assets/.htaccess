@@ -1,0 +1,4 @@
+# Vite names these files by content hash, so browsers can keep them for a year.
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

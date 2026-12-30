@@ -24,7 +24,7 @@ const Header = () => {
   };
 
   return (
-    <div
+    <header
       className={`headerContainer flex items-center justify-between bg-white p-3  ${
         menuOpen ? "menuOpen" : ""
       }`}
@@ -33,7 +33,11 @@ const Header = () => {
       <div className="headerLeft ml-16 flexHeaderLeft">
         <div className="logo">
           <Link to="/">
-            <img src={dda} alt="Logo" className="logo w-10 lg:w-16 xl:w-16" />
+            <img
+              src={dda}
+              alt="Alternative DDA Home Care logo"
+              className="logo w-10 lg:w-16 xl:w-16"
+            />
           </Link>
         </div>
         <div className="headerLogoText flex flex-col mobileHeaderText">
@@ -73,9 +77,9 @@ const Header = () => {
             className="text-rgb(0, 5, 27) focus:outline-none"
           >
             {menuOpen ? (
-              <img src={cancelMenu} alt="cancel" className="w-3.5" />
+              <img src={cancelMenu} alt="Close menu" className="w-3.5" />
             ) : (
-              <img src={grSmLogo} alt="hamburger" className=""  style={{width: "1.55rem"}}/>
+              <img src={grSmLogo} alt="Open menu" className=""  style={{width: "1.55rem"}}/>
             )}
           </button>
         </div>
@@ -204,13 +208,19 @@ const Header = () => {
           <div className="contactListFlex">
             <div className="contactLeft">
               <h3>Phone: </h3>
-              <p>+1 443-545-1660</p>
-              <p>+1 443-545-1650</p>
+              <p>
+                <a href="tel:+14435451660">+1 443-545-1660</a>
+              </p>
+              <p>
+                <a href="tel:+14435451650">+1 443-545-1650</a>
+              </p>
             </div>
             <div className="contactRight">
               <h3>Email: </h3>
               <p>
-                altsuport1 <br /> @gmail.com
+                <a href="mailto:altsuport1@gmail.com">
+                  altsuport1 <br /> @gmail.com
+                </a>
               </p>
             </div>
           </div>
@@ -218,12 +228,18 @@ const Header = () => {
           <div className="contactListFlexTab">
             <div className="contactLeftTab">
               <h3>Phone: </h3>
-              <p>+1 443-545-1660</p>
-              <p>+1 443-545-1650</p>
+              <p>
+                <a href="tel:+14435451660">+1 443-545-1660</a>
+              </p>
+              <p>
+                <a href="tel:+14435451650">+1 443-545-1650</a>
+              </p>
             </div>
             <div className="contactRightTab">
               <h3>Email: </h3>
-              <p> altsuport1@gmail.com</p>
+              <p>
+                <a href="mailto:altsuport1@gmail.com">altsuport1@gmail.com</a>
+              </p>
               <br />
               <h3>Fax: </h3>
               <p>+1 443-545-7323</p>
@@ -231,7 +247,7 @@ const Header = () => {
           </div>
         </div>
       </nav>
-    </div>
+    </header>
   );
 };
 
