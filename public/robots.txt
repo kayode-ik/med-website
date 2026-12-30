@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alternativesupportcare.com/sitemap.xml
